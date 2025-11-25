@@ -1,0 +1,7 @@
+{
+  "name": "DivisApp-17002086",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
